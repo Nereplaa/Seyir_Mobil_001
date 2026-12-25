@@ -127,8 +127,7 @@ Backend, masaüstü, web ve veritabanı katmanları en üst seviyede net şekild
 
 ## Geliştirici
 
-Alperen Yağmur — Kocaeli Sağlık ve Teknoloji Üniversitesi, Yazılım Mühendisliği — Seyir Mobil
-stajyeri.
+Alperen Yağmur — Seyir Mobil stajyeri.
 
 ## Lisans ve Atıf
 
