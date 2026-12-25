@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Bu projeye atıf yaparken lütfen aşağıdaki bilgileri kullanın. / Please cite this project as below."
+type: software
+title: "Seyir_Mobil_001"
+authors:
+  - family-names: "Yağmur"
+    given-names: "Alperen"
+    alias: "Nereplaa"
+repository-code: "https://github.com/Nereplaa/Seyir_Mobil_001"
+license-url: "https://github.com/Nereplaa/Seyir_Mobil_001/blob/main/LICENSE"
